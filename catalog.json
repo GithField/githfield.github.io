@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T05:03:32.438Z",
+  "generated": "2026-12-09T18:54:11.945Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -1552,24 +1552,24 @@
           "number": 5,
           "title": "[backlog] Publish ChemField dataset to OriginTrail DKG",
           "url": "https://github.com/ChemField/openchem/issues/5",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "agent"
           ],
           "goal": "De ChemField-compositiegraaf publiceerbaar als live OriginTrail/DKG-asset i.p.v. `prepared_not_published`: agent levert de publicatie-tooling + docs; de feitelijke publicatie draait Edwin met eigen wallet.",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 6,
           "title": "[backlog] Attach measured Noord-Holland clay chemistry",
           "url": "https://github.com/ChemField/openchem/issues/6",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "curatie"
           ],
           "goal": "Gemeten Noord-Holland-kleichemie aangehecht aan de bestaande locatie/diepte-mass-balance-templates; numerieke BOF-vs-klei enrichment-factors worden pas ontgrendeld voor records met status `measured` en gesloten massabalans.",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1588,14 +1588,14 @@
           "number": 14,
           "title": "EPIC: Slag Run — build out the full steel-slag → vanadium production chain",
           "url": "https://github.com/ChemField/openchem/issues/14",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "slag-run",
             "game",
             "backlog"
           ],
           "goal": "Tracking epic for Slag Run beyond v1. Design: docs/slag-run-game-design.md; chemistry: docs/vanadium-recovery-from-steel-slag.md; config: da",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1644,106 +1644,106 @@
           "number": 18,
           "title": "Slag Run: roasting / activation stage (V(III)→V(V))",
           "url": "https://github.com/ChemField/openchem/issues/18",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "slag-run",
             "game",
             "backlog"
           ],
           "goal": "Add the roast that makes fresh-slag vanadium leachable (part of #14; see docs/vanadium-recovery-from-steel-slag.md §2).",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 19,
           "title": "Slag Run: autoclave pressure-leach route (€7000)",
           "url": "https://github.com/ChemField/openchem/issues/19",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "slag-run",
             "game",
             "backlog"
           ],
           "goal": "Capital alternative to fine-mill+agitate (part of #14, config autoclave).",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 20,
           "title": "Slag Run: purification / solvent extraction (SX) + V/Cr separation",
           "url": "https://github.com/ChemField/openchem/issues/20",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "slag-run",
             "game",
             "backlog"
           ],
           "goal": "Clean the pregnant leach solution (part of #14; docs §4).",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 21,
           "title": "Slag Run: precipitation (AMV/APV) → calcination → V₂O₅ grade",
           "url": "https://github.com/ChemField/openchem/issues/21",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "slag-run",
             "game",
             "backlog"
           ],
           "goal": "Turn purified vanadate into product (part of #14; docs §5-6).",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 22,
           "title": "Slag Run: Cr(VI) safety mechanic + reputation/penalty",
           "url": "https://github.com/ChemField/openchem/issues/22",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "slag-run",
             "game",
             "backlog"
           ],
           "goal": "Make chromium safety scored (part of #14; docs §7).",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 23,
           "title": "Slag Run: tier-2 economy — reinvest V₂O₅ sales, unlock large mills/autoclave",
           "url": "https://github.com/ChemField/openchem/issues/23",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "slag-run",
             "game",
             "backlog"
           ],
           "goal": "Progression loop (part of #14, config large mills/autoclave already priced).",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 24,
           "title": "Slag Run → Speciation Quest: pass V₂O₅ yield as starting state",
           "url": "https://github.com/ChemField/openchem/issues/24",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "slag-run",
             "game",
             "backlog"
           ],
           "goal": "Wire the two games together (part of #14).",
-          "status": "queued",
+          "status": "done",
           "pr": null
         }
       ],
       "counts": {
         "docs": 4,
-        "open": 10,
+        "open": 0,
         "review": 0,
-        "done": 5
+        "done": 15
       }
     },
     {
