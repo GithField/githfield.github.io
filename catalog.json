@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:40:06.285Z",
+  "generated": "2026-12-17T22:28:55.496Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -2720,13 +2720,13 @@
           "number": 54,
           "title": "[CG-03] Expose references & call-graph as P2P-queryable edges over the fabric",
           "url": "https://github.com/Knitweb/gither/issues/54",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:code-graph",
             "P1"
           ],
           "goal": "Epic: code-graph · Priority: P1 · Demand: 6/100 roles · Levels: High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -2785,13 +2785,13 @@
           "number": 59,
           "title": "[CG-08] P2P query API: symbol-search / find-references / dependents / ancestry (Lens/RLM-style)",
           "url": "https://github.com/Knitweb/gither/issues/59",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:code-graph",
             "P1"
           ],
           "goal": "Epic: code-graph · Priority: P1 · Demand: 7/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -2888,9 +2888,9 @@
       ],
       "counts": {
         "docs": 3,
-        "open": 58,
+        "open": 56,
         "review": 0,
-        "done": 7
+        "done": 9
       }
     },
     {
