@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T13:46:10.364Z",
+  "generated": "2026-12-17T18:40:06.285Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -53,13 +53,13 @@
           "number": 7,
           "title": "[BT-003] Enforce normalise_weights to sum to exactly 1_000_000 ppm and prove it for all positive inputs",
           "url": "https://github.com/Knitweb/bt/issues/7",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:eur-anchor-basket-marketdata",
             "P0"
           ],
           "goal": "Epic: eur-anchor-basket-marketdata · Priority: P0 · Demand: 5/100 roles · Levels: High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -79,26 +79,26 @@
           "number": 9,
           "title": "[BT-005] Reject expired and invalidly-signed knowledge claims from forming basket components",
           "url": "https://github.com/Knitweb/bt/issues/9",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:eur-anchor-basket-marketdata",
             "P0"
           ],
           "goal": "Epic: eur-anchor-basket-marketdata · Priority: P0 · Demand: 5/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 10,
           "title": "[BT-006] Prove integer quote rounding (ceil) never underpays the seller across indivisible fills",
           "url": "https://github.com/Knitweb/bt/issues/10",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:eur-anchor-basket-marketdata",
             "P0"
           ],
           "goal": "Epic: eur-anchor-basket-marketdata · Priority: P0 · Demand: 6/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -872,13 +872,13 @@
           "number": 70,
           "title": "[BT-066] Define and freeze the signed gossip Envelope wire format",
           "url": "https://github.com/Knitweb/bt/issues/70",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P0"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P0 · Demand: 7/100 roles · Levels: Low, Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -950,13 +950,13 @@
           "number": 76,
           "title": "[BT-072] Enforce per-peer anti-spam rate limiting at envelope ingest",
           "url": "https://github.com/Knitweb/bt/issues/76",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P0"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P0 · Demand: 6/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -976,13 +976,13 @@
           "number": 78,
           "title": "[BT-074] Detect and drop replayed and stale envelopes with a nonce+id replay cache",
           "url": "https://github.com/Knitweb/bt/issues/78",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P0"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P0 · Demand: 6/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1002,13 +1002,13 @@
           "number": 80,
           "title": "[BT-076] Add an explicit envelope schema_version field with forward-compatible rejection",
           "url": "https://github.com/Knitweb/bt/issues/80",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P1"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P1 · Demand: 4/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1314,13 +1314,13 @@
           "number": 104,
           "title": "[BT-100] Enforce actor-authorisation Sybil gate: reject orders whose signer is not a registered person, owner-linked agent, or the VoteBank DAO",
           "url": "https://github.com/Knitweb/bt/issues/104",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:security-formal-ops-ux-docs",
             "P0"
           ],
           "goal": "Epic: security-formal-ops-ux-docs · Priority: P0 · Demand: 9/100 roles · Levels: Low, Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1366,13 +1366,13 @@
           "number": 108,
           "title": "[BT-104] Encode FORMAL_SPEC invariants I1-I10 as a dedicated tests/test_invariants.py suite wired into CI",
           "url": "https://github.com/Knitweb/bt/issues/108",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:security-formal-ops-ux-docs",
             "P0"
           ],
           "goal": "Epic: security-formal-ops-ux-docs · Priority: P0 · Demand: 4/100 roles · Levels: High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1495,9 +1495,9 @@
       ],
       "counts": {
         "docs": 0,
-        "open": 27,
+        "open": 18,
         "review": 0,
-        "done": 87
+        "done": 96
       }
     },
     {
