@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T22:28:55.496Z",
+  "generated": "2026-12-18T01:45:53.891Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -885,13 +885,13 @@
           "number": 71,
           "title": "[BT-067] Persist PeerStore to a durable append-only envelope log",
           "url": "https://github.com/Knitweb/bt/issues/71",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P0"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P0 · Demand: 8/100 roles · Levels: Low, Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1041,13 +1041,13 @@
           "number": 83,
           "title": "[BT-079] Implement deterministic anti-entropy sync to reconcile divergent envelope sets",
           "url": "https://github.com/Knitweb/bt/issues/83",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P1"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P1 · Demand: 5/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1495,9 +1495,9 @@
       ],
       "counts": {
         "docs": 0,
-        "open": 18,
+        "open": 16,
         "review": 0,
-        "done": 96
+        "done": 98
       }
     },
     {
