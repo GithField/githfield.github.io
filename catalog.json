@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T07:14:45.133Z",
+  "generated": "2026-12-18T13:51:38.030Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -391,13 +391,13 @@
           "number": 33,
           "title": "[BT-029] Add `bt sync` reconciliation CLI with deterministic dry-run diff before applying merge",
           "url": "https://github.com/Knitweb/bt/issues/33",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:offline-reconciliation-wallet",
             "P2"
           ],
           "goal": "Epic: offline-reconciliation-wallet · Priority: P2 · Demand: 5/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1054,13 +1054,13 @@
           "number": 84,
           "title": "[BT-080] Provide a plain-language mesh/relay status surface for the trade UI",
           "url": "https://github.com/Knitweb/bt/issues/84",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P1"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P1 · Demand: 4/100 roles · Levels: Low, Medium",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1495,9 +1495,9 @@
       ],
       "counts": {
         "docs": 0,
-        "open": 8,
+        "open": 6,
         "review": 0,
-        "done": 106
+        "done": 108
       }
     },
     {
@@ -3077,13 +3077,25 @@
           "goal": "Countries currently have schema.py (20-account template) but params.json is AI-estimated, not source-verified. Need:",
           "status": "done",
           "pr": null
+        },
+        {
+          "number": 84,
+          "title": "RulesetRegistry.load_all() silently skips 19 of 25 bundled rulesets",
+          "url": "https://github.com/ledgerfield/ledgerfield/issues/84",
+          "state": "closed",
+          "labels": [
+            "bug"
+          ],
+          "goal": "RulesetRegistry.loadall() loads only 6 of the 25 bundled rulesets: CN, IT, JP, NL, PT and TW. The other 19 are dropped without a word. Found",
+          "status": "done",
+          "pr": null
         }
       ],
       "counts": {
         "docs": 0,
         "open": 2,
         "review": 0,
-        "done": 14
+        "done": 15
       }
     },
     {
@@ -3624,14 +3636,14 @@
           "number": 71,
           "title": "erlay reconcile (#69): adaptive fanout / early-exit to cut the constant-factor frame overhead for small diffs",
           "url": "https://github.com/Knitweb/pulse/issues/71",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "type:p2p",
             "prio:low",
             "MoSCoW: Could"
           ],
           "goal": "Verify of #69 noted the bisection reconciliation incurs a ~constant-factor frame overhead (~200 frames even at diff=2 over a 4000-CID invent",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -4983,13 +4995,249 @@
           "goal": "Since #391, each pulse node daemon holds a Treasury. Escrowed rewards live only in memory, so a restart drops a reward that was earned but i",
           "status": "done",
           "pr": null
+        },
+        {
+          "number": 397,
+          "title": "Light node: same canonical key notation as core crypto",
+          "url": "https://github.com/Knitweb/pulse/issues/397",
+          "state": "closed",
+          "labels": [],
+          "goal": "Since #384, knitweb.core.crypto.verify and crypto.address accept only the notation crypto itself emits:",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 400,
+          "title": "Epic: protocol maturity roadmap (spec, finality, conformance, devnet, fuzzing, API)",
+          "url": "https://github.com/Knitweb/pulse/issues/400",
+          "state": "open",
+          "labels": [],
+          "goal": "Tracking epic for bringing the Knitweb protocol stack to the maturity level of large public networks. Every item gets its own issue and PR; ",
+          "status": "queued",
+          "pr": null
+        },
+        {
+          "number": 401,
+          "title": "PLS economics specification and simulation (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/401",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400 (Economics: written and simulated PLS model).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 402,
+          "title": "Devnet and chaos harness (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/402",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400 (Testing: multi-node devnet + chaos harness, runnable in CI).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 403,
+          "title": "Finality gadget: checkpoints, justification/finalisation and slashable attestation evidence (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/403",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400 (consensus and safety).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 404,
+          "title": "pulse node acknowledges a received knit and an escrowed reward before persisting them",
+          "url": "https://github.com/Knitweb/pulse/issues/404",
+          "state": "closed",
+          "labels": [],
+          "goal": "Found by the devnet crash scenarios (#402).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 405,
+          "title": "No dial deadline: one silent peer stalls FabricNode reconcile and weave",
+          "url": "https://github.com/Knitweb/pulse/issues/405",
+          "state": "closed",
+          "labels": [],
+          "goal": "Found by the devnet blackhole partition scenario (#402).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 409,
+          "title": "Mint on metered work instead of escrow (R1, from #401)",
+          "url": "https://github.com/Knitweb/pulse/issues/409",
+          "state": "closed",
+          "labels": [],
+          "goal": "Follow-up from #401 (docs/PLSECONOMICS.md, G1 and G11). Part of #400.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 410,
+          "title": "Verifiable issuance and one witness set per PLS web (R2, from #401, after #403)",
+          "url": "https://github.com/Knitweb/pulse/issues/410",
+          "state": "open",
+          "labels": [],
+          "goal": "Follow-up from #401 (docs/PLSECONOMICS.md, G5 to G7). Part of #400. Depends on the finality work in #403.",
+          "status": "queued",
+          "pr": null
+        },
+        {
+          "number": 411,
+          "title": "Personhood-bound owners and committee-selected attesters (R3, from #401)",
+          "url": "https://github.com/Knitweb/pulse/issues/411",
+          "state": "closed",
+          "labels": [],
+          "goal": "Follow-up from #401 (docs/PLSECONOMICS.md, G2 and G3). Part of #400. The owner approved building this.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 412,
+          "title": "Paid and bonded attesters (R4, from #401)",
+          "url": "https://github.com/Knitweb/pulse/issues/412",
+          "state": "open",
+          "labels": [],
+          "goal": "Follow-up from #401 (docs/PLSECONOMICS.md, G4). Part of #400. The owner approved building this. The forfeiture depends on the slashing-evide",
+          "status": "queued",
+          "pr": null
+        },
+        {
+          "number": 413,
+          "title": "Standing bonus lets the mint exceed the escrow (R5, from #401)",
+          "url": "https://github.com/Knitweb/pulse/issues/413",
+          "state": "closed",
+          "labels": [],
+          "goal": "Follow-up from #401 (docs/PLSECONOMICS.md, G10). Part of #400.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 414,
+          "title": "Burn on exposure and PLS mint authority are not implemented (from #401)",
+          "url": "https://github.com/Knitweb/pulse/issues/414",
+          "state": "open",
+          "labels": [],
+          "goal": "Follow-up from #401 (docs/PLSECONOMICS.md, §1 and §6). Part of #400.",
+          "status": "queued",
+          "pr": null
+        },
+        {
+          "number": 417,
+          "title": "Run the finality gadget in pulse node, and slash double knit-debit attestations (follow-up to #403)",
+          "url": "https://github.com/Knitweb/pulse/issues/417",
+          "state": "closed",
+          "labels": [],
+          "goal": "Follow-up to #403 / #407. Part of #400.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 422,
+          "title": "Hot-path efficiency: avoid repeated verification and decoding (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/422",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400. A node should spend as little compute as it can: the same record, attestation or signature reaches it several times (several p",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 423,
+          "title": "Cooperative verification: work sharing and confidence states (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/423",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 427,
+          "title": "Continuous fuzzing of decoders and verifiers (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/427",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400 (\"Continuous fuzzing of decoders and verifiers in CI, with a regression corpus\").",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 430,
+          "title": "Cooperative verification in fabric ingest, measured on the devnet (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/430",
+          "state": "closed",
+          "labels": [],
+          "goal": "Follow-up to #423 / #428 (part of #400).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 431,
+          "title": "Grinding-resistant assignment seed for cooperative verification (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/431",
+          "state": "open",
+          "labels": [],
+          "goal": "Follow-up to #423 / #428 (part of #400).",
+          "status": "review",
+          "pr": {
+            "number": 438,
+            "url": "https://github.com/Knitweb/pulse/pull/438"
+          }
+        },
+        {
+          "number": 432,
+          "title": "Cap shots in simulate_counts; low-s signing and canonical_signature (follow-up to #429)",
+          "url": "https://github.com/Knitweb/pulse/issues/432",
+          "state": "closed",
+          "labels": [],
+          "goal": "Follow-up to #429 (part of #400). Two items its fuzz suite left open.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 437,
+          "title": "Cross-client conformance vector set (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/437",
+          "state": "open",
+          "labels": [],
+          "goal": "Part of #400 (item: one versioned cross-client conformance vector set).",
+          "status": "queued",
+          "pr": null
+        },
+        {
+          "number": 439,
+          "title": "Bonded attesters count toward k; pulse node serves locks, releases and exposures",
+          "url": "https://github.com/Knitweb/pulse/issues/439",
+          "state": "open",
+          "labels": [],
+          "goal": "Follow-up to #433 and #436 (R2 #410, R4 #412). Part of #400.",
+          "status": "review",
+          "pr": {
+            "number": 442,
+            "url": "https://github.com/Knitweb/pulse/pull/442"
+          }
+        },
+        {
+          "number": 440,
+          "title": "Turn on the cooperative-verification beacon in the fabric (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/440",
+          "state": "open",
+          "labels": [],
+          "goal": "Follow-up to #430 (PR #435) and #431 (PR #438), part of #400.",
+          "status": "queued",
+          "pr": null
         }
       ],
       "counts": {
         "docs": 3,
-        "open": 20,
-        "review": 0,
-        "done": 113
+        "open": 27,
+        "review": 2,
+        "done": 129
       }
     },
     {
