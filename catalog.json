@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T01:45:53.891Z",
+  "generated": "2026-12-18T07:14:45.133Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -183,26 +183,26 @@
           "number": 17,
           "title": "[BT-013] Implement conflict-free event-log merge by canonical event ID (CRDT OR-Set semantics)",
           "url": "https://github.com/Knitweb/bt/issues/17",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:offline-reconciliation-wallet",
             "P0"
           ],
           "goal": "Epic: offline-reconciliation-wallet · Priority: P0 · Demand: 8/100 roles · Levels: Low, Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 18,
           "title": "[BT-014] Define deterministic total order over merged events (signed timestamp then canonical hash tie-break)",
           "url": "https://github.com/Knitweb/bt/issues/18",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:offline-reconciliation-wallet",
             "P0"
           ],
           "goal": "Epic: offline-reconciliation-wallet · Priority: P0 · Demand: 7/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -378,13 +378,13 @@
           "number": 32,
           "title": "[BT-028] Bound stale-capture influence: expire offline captures by signed capture-age and reject replayed envelopes",
           "url": "https://github.com/Knitweb/bt/issues/32",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:offline-reconciliation-wallet",
             "P1"
           ],
           "goal": "Epic: offline-reconciliation-wallet · Priority: P1 · Demand: 6/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -898,26 +898,26 @@
           "number": 72,
           "title": "[BT-068] Implement multi-hop gossip fan-out with per-peer seen-set suppression",
           "url": "https://github.com/Knitweb/bt/issues/72",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P0"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P0 · Demand: 6/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 73,
           "title": "[BT-069] Add a mailbox relay that stores envelopes for offline peers and replays on reconnect",
           "url": "https://github.com/Knitweb/bt/issues/73",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P0"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P0 · Demand: 6/100 roles · Levels: Low, Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -937,13 +937,13 @@
           "number": 75,
           "title": "[BT-071] Build a peer-discovery exchange of signed peer-descriptor records",
           "url": "https://github.com/Knitweb/bt/issues/75",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P0"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P0 · Demand: 6/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1015,13 +1015,13 @@
           "number": 81,
           "title": "[BT-077] Prioritize critical envelopes in the Bluetooth-mesh forwarding queue",
           "url": "https://github.com/Knitweb/bt/issues/81",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P1"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P1 · Demand: 3/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1353,13 +1353,13 @@
           "number": 107,
           "title": "[BT-103] Prove submit_real_funds_order cannot bypass any readiness blocker (asset profiles, deployed adapter, audit reference, chain receipt checks)",
           "url": "https://github.com/Knitweb/bt/issues/107",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:security-formal-ops-ux-docs",
             "P0"
           ],
           "goal": "Epic: security-formal-ops-ux-docs · Priority: P0 · Demand: 5/100 roles · Levels: High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1495,9 +1495,9 @@
       ],
       "counts": {
         "docs": 0,
-        "open": 16,
+        "open": 8,
         "review": 0,
-        "done": 98
+        "done": 106
       }
     },
     {
@@ -4778,24 +4778,24 @@
           "number": 275,
           "title": "Sprint A1: RelayPool — multi-relay fanout with failover",
           "url": "https://github.com/Knitweb/pulse/issues/275",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "enhancement"
           ],
           "goal": "- Implement RelayPool in src/knitweb/p2p/relay.py — fans out over multiple RelayTransport instances via asyncio.gather, returns first succes",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 276,
           "title": "Sprint A3: Region-aware bootstrap registry",
           "url": "https://github.com/Knitweb/pulse/issues/276",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "enhancement"
           ],
           "goal": "- BootstrapRegistry in src/knitweb/p2p/bootstrap.py backed by bootstrap.json: [{region, relayurl, pubkey, lastseenms: int}]",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -4938,18 +4938,58 @@
           "number": 347,
           "title": "Vein interop drift: tests/interop/test_vein_p2p.py fails against knitweb_vein HEAD (4 tests)",
           "url": "https://github.com/Knitweb/pulse/issues/347",
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "goal": "Pre-existing on main (fails identically with and without #346; the module never imports token.par).",
-          "status": "queued",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 380,
+          "title": "pouw/vein_bridge: publish_* calls async FabricNode.weave/link without await",
+          "url": "https://github.com/Knitweb/pulse/issues/380",
+          "state": "closed",
+          "labels": [],
+          "goal": "src/knitweb/pouw/veinbridge.py calls node.weave(...) (lines 40 and 82) and node.link(...). These functions are typed for FabricNode, but Fab",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 388,
+          "title": "Deliver witness and work attestations over p2p so pending credits and escrowed rewards settle",
+          "url": "https://github.com/Knitweb/pulse/issues/388",
+          "state": "closed",
+          "labels": [],
+          "goal": "- #386 holds PLS that arrives over p2p as pending until a quorum of witnesses attests the sender's debit (AccountNode.confirmreceived).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 390,
+          "title": "Configure witness set and treasury in the pulse node daemon",
+          "url": "https://github.com/Knitweb/pulse/issues/390",
+          "state": "closed",
+          "labels": [],
+          "goal": "- Daemon configuration. Follow the existing pattern: node flags plus PULSE environment variables, with flags overriding the environment.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 392,
+          "title": "Persist escrowed rewards across pulse node restarts",
+          "url": "https://github.com/Knitweb/pulse/issues/392",
+          "state": "closed",
+          "labels": [],
+          "goal": "Since #391, each pulse node daemon holds a Treasury. Escrowed rewards live only in memory, so a restart drops a reward that was earned but i",
+          "status": "done",
           "pr": null
         }
       ],
       "counts": {
         "docs": 3,
-        "open": 23,
+        "open": 20,
         "review": 0,
-        "done": 106
+        "done": 113
       }
     },
     {
