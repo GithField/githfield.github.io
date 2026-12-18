@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T18:51:28.293Z",
+  "generated": "2026-12-18T22:44:48.370Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -1470,13 +1470,13 @@
           "number": 116,
           "title": "[BT-112] Implement scripts/make_source_bundle.py and a sovereign-release checklist producing a verifiable bundle + manifest recoverable without GitHub",
           "url": "https://github.com/Knitweb/bt/issues/116",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:security-formal-ops-ux-docs",
             "P1"
           ],
           "goal": "Epic: security-formal-ops-ux-docs · Priority: P1 · Demand: 4/100 roles · Levels: High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1495,9 +1495,9 @@
       ],
       "counts": {
         "docs": 0,
-        "open": 3,
+        "open": 2,
         "review": 0,
-        "done": 111
+        "done": 112
       }
     },
     {
@@ -5080,10 +5080,10 @@
           "number": 410,
           "title": "Verifiable issuance and one witness set per PLS web (R2, from #401, after #403)",
           "url": "https://github.com/Knitweb/pulse/issues/410",
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "goal": "Follow-up from #401 (docs/PLSECONOMICS.md, G5 to G7). Part of #400. Depends on the finality work in #403.",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -5365,13 +5365,73 @@
           "goal": "Two parts of \"protocol v2\" have no activation point yet (KIP-0002 is a Draft with the point marked OPEN, and #410 lists mandatory witnessed ",
           "status": "queued",
           "pr": null
+        },
+        {
+          "number": 471,
+          "title": "Bootstrap allowance: a capped, authority-signed issuance for a web with zero supply (G9, part of #410)",
+          "url": "https://github.com/Knitweb/pulse/issues/471",
+          "state": "open",
+          "labels": [],
+          "goal": "A PLS web that starts with zero supply can never mint (gap G9 in docs/PLSECONOMICS.md). A reward is a fraction of the escrow, so every escro",
+          "status": "queued",
+          "pr": null
+        },
+        {
+          "number": 475,
+          "title": "Local devnet explorer (part of #400, public testnet deferred)",
+          "url": "https://github.com/Knitweb/pulse/issues/475",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of the protocol maturity epic (#400), specifically the \"Public testnet with an",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 477,
+          "title": "Public testnet bootstrap kit: genesis template, node manifests, join docs (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/477",
+          "state": "closed",
+          "labels": [],
+          "goal": "Deployment-readiness half of the \"Public testnet with an explorer\" item of #400. The owner approved a public testnet in principle on 2026-12",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 479,
+          "title": "p2p demonstration suite: scripted, recorded multi-node scenarios (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/479",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of the protocol-maturity epic #400.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 481,
+          "title": "pulse node has no bootstrap-peer discovery mechanism (found while building the testnet kit, part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/481",
+          "state": "closed",
+          "labels": [],
+          "goal": "\\testnet/README.md\\ and \\testnet/bootstrappeers.example.json\\ (merged in #478) describe a bootstrap-peers file an operator hands a joining n",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 483,
+          "title": "Sign tagged releases (sigstore/cosign, part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/483",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400 (organisation security baseline). SECURITY.md, Dependabot, secret scanning, code scanning and branch protection are already in ",
+          "status": "done",
+          "pr": null
         }
       ],
       "counts": {
         "docs": 3,
         "open": 26,
         "review": 0,
-        "done": 144
+        "done": 150
       }
     },
     {
