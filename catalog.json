@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T13:51:38.030Z",
+  "generated": "2026-12-18T18:51:28.293Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -989,13 +989,13 @@
           "number": 79,
           "title": "[BT-075] Bound and validate envelope timestamps with a max-clock-skew window",
           "url": "https://github.com/Knitweb/bt/issues/79",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P1"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P1 · Demand: 5/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1067,13 +1067,13 @@
           "number": 85,
           "title": "[BT-081] Build a transport-conformance test suite proving relays cannot alter or forge market state",
           "url": "https://github.com/Knitweb/bt/issues/85",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P1"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P1 · Demand: 5/100 roles · Levels: High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1093,13 +1093,13 @@
           "number": 87,
           "title": "[BT-083] Add a bounded expiry/TTL policy for relayed envelopes",
           "url": "https://github.com/Knitweb/bt/issues/87",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:p2p-transport-and-mesh",
             "P2"
           ],
           "goal": "Epic: p2p-transport-and-mesh · Priority: P2 · Demand: 4/100 roles · Levels: Medium, High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -1495,9 +1495,9 @@
       ],
       "counts": {
         "docs": 0,
-        "open": 6,
+        "open": 3,
         "review": 0,
-        "done": 108
+        "done": 111
       }
     },
     {
@@ -5180,14 +5180,11 @@
           "number": 431,
           "title": "Grinding-resistant assignment seed for cooperative verification (part of #400)",
           "url": "https://github.com/Knitweb/pulse/issues/431",
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "goal": "Follow-up to #423 / #428 (part of #400).",
-          "status": "review",
-          "pr": {
-            "number": 438,
-            "url": "https://github.com/Knitweb/pulse/pull/438"
-          }
+          "status": "done",
+          "pr": null
         },
         {
           "number": 432,
@@ -5203,41 +5200,178 @@
           "number": 437,
           "title": "Cross-client conformance vector set (part of #400)",
           "url": "https://github.com/Knitweb/pulse/issues/437",
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "goal": "Part of #400 (item: one versioned cross-client conformance vector set).",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
           "number": 439,
           "title": "Bonded attesters count toward k; pulse node serves locks, releases and exposures",
           "url": "https://github.com/Knitweb/pulse/issues/439",
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "goal": "Follow-up to #433 and #436 (R2 #410, R4 #412). Part of #400.",
-          "status": "review",
-          "pr": {
-            "number": 442,
-            "url": "https://github.com/Knitweb/pulse/pull/442"
-          }
+          "status": "done",
+          "pr": null
         },
         {
           "number": 440,
           "title": "Turn on the cooperative-verification beacon in the fabric (part of #400)",
           "url": "https://github.com/Knitweb/pulse/issues/440",
-          "state": "open",
+          "state": "closed",
           "labels": [],
           "goal": "Follow-up to #430 (PR #435) and #431 (PR #438), part of #400.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 443,
+          "title": "Identity proofs: verify once per peer session, not per request",
+          "url": "https://github.com/Knitweb/pulse/issues/443",
+          "state": "closed",
+          "labels": [],
+          "goal": "Every outbound request carries a fresh identity proof (#58, #90), and the receiver checks it with one ECDSA verification. The verify cache (",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 444,
+          "title": "Decode caps in web/lightnode.js and a v2 vector set that pins them (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/444",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400. Follow-up to #437 / #441.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 447,
+          "title": "Catch-up from peers: finalised checkpoints after a restart, and issuance credits a witness missed",
+          "url": "https://github.com/Knitweb/pulse/issues/447",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #410 and #400.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 448,
+          "title": "Sampled re-execution of work units; a false units claim becomes false-work evidence",
+          "url": "https://github.com/Knitweb/pulse/issues/448",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #412.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 451,
+          "title": "Vein interop tests are skipped in CI and fail with knitweb_vein 0.1.1",
+          "url": "https://github.com/Knitweb/pulse/issues/451",
+          "state": "closed",
+          "labels": [],
+          "goal": "tests/interop/testveinp2p.py runs only when knitwebvein is importable. CI does not install it, so CI skips these tests and stays green. On m",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 453,
+          "title": "Light-client finality proofs and signed query receipts (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/453",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400 (light-client sync, and the economics item).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 454,
+          "title": "Use audited secp256k1 libraries in Python and the light node (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/454",
+          "state": "open",
+          "labels": [],
+          "goal": "Part of #400. Owner decision of 2026-12-18: protocol rules stay in this repository; the elliptic-curve primitives come from maintained, audi",
+          "status": "queued",
+          "pr": null
+        },
+        {
+          "number": 458,
+          "title": "Stable, versioned OpenAPI spec for the node's relay, gateway and wire interfaces (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/458",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400 (Interfaces: a stable, versioned node API spec).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 460,
+          "title": "State snapshots and fast sync (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/460",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of the protocol maturity epic #400 (item: State snapshots and fast sync).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 462,
+          "title": "A KIP process and an executable-spec index (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/462",
+          "state": "closed",
+          "labels": [],
+          "goal": "Part of #400 (Specification and process: an executable protocol specification with a numbered improvement-proposal process).",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 463,
+          "title": "Adopt crypto.Signer in AccountNode, DebitWitness and FabricNode (part of #400)",
+          "url": "https://github.com/Knitweb/pulse/issues/463",
+          "state": "closed",
+          "labels": [],
+          "goal": "crypto.Signer (#424, #434) holds a parsed private key and signs low-s, so an owner that signs repeatedly derives its key once. Feed uses it.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 466,
+          "title": "Relay script and nginx config differ from the OpenAPI relay contract",
+          "url": "https://github.com/Knitweb/pulse/issues/466",
+          "state": "closed",
+          "labels": [],
+          "goal": "The OpenAPI spec (#461) and its drift check found three places where deployment files and the daemon's relay contract disagree.",
+          "status": "done",
+          "pr": null
+        },
+        {
+          "number": 469,
+          "title": "Dynamic attester bond and lock duration (KIP-0004, part of #412)",
+          "url": "https://github.com/Knitweb/pulse/issues/469",
+          "state": "open",
+          "labels": [],
+          "goal": "Part of #412 and #410. Part of #400.",
+          "status": "queued",
+          "pr": null
+        },
+        {
+          "number": 470,
+          "title": "Protocol v2: activation epoch, low-s as an ingest policy, mandatory witnessed issuance (KIP-0002, part of #410)",
+          "url": "https://github.com/Knitweb/pulse/issues/470",
+          "state": "open",
+          "labels": [],
+          "goal": "Two parts of \"protocol v2\" have no activation point yet (KIP-0002 is a Draft with the point marked OPEN, and #410 lists mandatory witnessed ",
           "status": "queued",
           "pr": null
         }
       ],
       "counts": {
         "docs": 3,
-        "open": 27,
-        "review": 2,
-        "done": 129
+        "open": 26,
+        "review": 0,
+        "done": 144
       }
     },
     {
