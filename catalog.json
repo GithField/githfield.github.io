@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T06:58:04.588Z",
+  "generated": "2026-12-19T13:12:06.827Z",
   "fieldCount": 17,
   "fields": [
     {
@@ -2694,13 +2694,13 @@
           "number": 52,
           "title": "[CG-01] Port codegraph's symbol index to content-addressed code-atoms on the Knitweb fabric",
           "url": "https://github.com/Knitweb/gither/issues/52",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "epic:code-graph",
             "P0"
           ],
           "goal": "Epic: code-graph · Priority: P0 · Demand: 7/100 roles · Levels: High",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -2888,9 +2888,9 @@
       ],
       "counts": {
         "docs": 3,
-        "open": 56,
+        "open": 55,
         "review": 0,
-        "done": 9
+        "done": 10
       }
     },
     {
@@ -3937,7 +3937,7 @@
           "number": 111,
           "title": "[IL-101] Recursive distill controller (trap 2 — the missing middle)",
           "url": "https://github.com/Knitweb/pulse/issues/111",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "MoSCoW: Should",
             "track-p",
@@ -3945,7 +3945,7 @@
             "mining"
           ],
           "goal": "⛔ Blocked by: #110 (IL-100)",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -3998,7 +3998,7 @@
           "number": 115,
           "title": "[IL-105] Register distill as a PoUW job class with split verification",
           "url": "https://github.com/Knitweb/pulse/issues/115",
-          "state": "open",
+          "state": "closed",
           "labels": [
             "MoSCoW: Should",
             "track-p",
@@ -4006,7 +4006,7 @@
             "settlement"
           ],
           "goal": "⛔ Blocked by: #110, #111, #112 (IL-100, IL-101, IL-102)",
-          "status": "queued",
+          "status": "done",
           "pr": null
         },
         {
@@ -5425,13 +5425,23 @@
           "goal": "Part of #400 (organisation security baseline). SECURITY.md, Dependabot, secret scanning, code scanning and branch protection are already in ",
           "status": "done",
           "pr": null
+        },
+        {
+          "number": 485,
+          "title": "Wire DISTILL_JOB_CLASS into pouw/scheduler.py and pouw/marketplace.py (follow-up from #115)",
+          "url": "https://github.com/Knitweb/pulse/issues/485",
+          "state": "closed",
+          "labels": [],
+          "goal": "Opgevallen bij het sluiten van #115 (IL-105): src/knitweb/pouw/job.py heeft DISTILLJOBCLASS/DistillManifest/splitsettles() compleet en getes",
+          "status": "done",
+          "pr": null
         }
       ],
       "counts": {
         "docs": 3,
-        "open": 26,
+        "open": 24,
         "review": 0,
-        "done": 150
+        "done": 153
       }
     },
     {
