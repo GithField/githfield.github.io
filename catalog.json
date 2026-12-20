@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T08:44:32.215Z",
+  "generated": "2026-12-20T14:51:38.719Z",
   "fieldCount": 18,
   "fields": [
     {
@@ -1883,11 +1883,21 @@
           "goal": "As of tonight (2026-07-07), https://stooq.com/q/d/l/?s=aapl.us&i=d no longer returns CSV to plain HTTP clients — it serves a JavaScript SHA-",
           "status": "done",
           "pr": null
+        },
+        {
+          "number": 12,
+          "title": "Macro-economy source: World Bank WDI (GDP, fiscal, credit) for the MacroLens",
+          "url": "https://github.com/FinField/scrapers/issues/12",
+          "state": "open",
+          "labels": [],
+          "goal": "The MacroLens (FinField/lens) reads macro facts from \"XX MACRO\" pseudo-entities, but today only euro-area rates/FX/HICP are covered (ecb-sdm",
+          "status": "queued",
+          "pr": null
         }
       ],
       "counts": {
         "docs": 0,
-        "open": 1,
+        "open": 2,
         "review": 0,
         "done": 3
       }
